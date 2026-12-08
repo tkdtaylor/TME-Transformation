@@ -2,7 +2,7 @@
 
 # AI Foundational Suite
 
-A vendor-neutral, 15-document operational governance and implementation starter suite (`00` through `14`) designed to help an organization's **AI Center of Excellence (CoE)** operationalize the [AI Adoption Framework (AIAF)](../AIAdoptionFramework.md) from Day-0 executive mandate through custom agent production gates and continuous GenAIOps.
+A vendor-neutral, 16-document operational governance and implementation starter suite (`00` through `14` plus `08A`) designed to help an organization's **AI Center of Excellence (CoE)** operationalize the [AI Adoption Framework (AIAF)](../AIAdoptionFramework.md) from Day-0 executive mandate through custom agent production gates and continuous GenAIOps.
 
 All documents in this folder are **non-prescriptive reference templates** pre-populated with industry-agnostic enterprise baselines so internal teams do not have to start from a blank page. Adapt, consolidate, or replace any document to fit your internal risk appetite, regulatory regime, and technology stack.
 
@@ -41,6 +41,7 @@ All documents in this folder are **non-prescriptive reference templates** pre-po
 | **`06`** | [06 AI Security Incident Response & 90-Day Kill-Switch Drill Runbook](06_AISecurityIncidentAndKillSwitchRunbook.md) | `SEV-1` to `SEV-4` matrix, 5-layer `<15-minute` containment hierarchy, CLI runbooks, and quarterly drill log (`KSD-001` to `KSD-004`) | CISO / SOC Incident Response, AI CoE & IT Ops |
 | **`07`** | [07 Strategic Drivers, Capability Inventory & Thin-vs.-Valued Work Assessment](07_StrategicDriversAndThinValuedWork.md) | 14 strategic drivers (`DRV-01` to `DRV-14`), hard constraints (`CON-01` to `CON-06`), 10 capabilities (`CAP-01` to `CAP-10`), and Thin-vs.-Valued matrix | AI CoE Lead, Strategy Lead & BU Heads |
 | **`08`** | [08 AI Use Case Intake Cards & Scored Portfolio Backlog](08_AIUseCaseIntakeAndPortfolioBacklog.md) | 6-dimension weighted prioritization rubric, scored backlog (`UC-001` to `UC-010`), and sample intake cards | AI CoE Intake Lead & BU Champions |
+| **`08A`** | [08A Agentic Use Case Ideas & ROI Guide](08A_AgenticUseCaseIdeasAndROIGuide.md) | Pre-clinic starter menu (`NC-01` to `NC-10`, `HC-01` to `HC-03`), no-code vs. code-first decision flow, and 5-driver evergreen TCO model | AI CoE Intake Lead & BU Sponsors |
 
 ### Tier 3: FinOps Seat Governance & Capability Maturity Roadmap (`09` to `10`)
 
@@ -64,7 +65,7 @@ All documents in this folder are **non-prescriptive reference templates** pre-po
 
 The narrative baselines in this folder pair directly with the blank working templates in [Templates](../Templates/README.md):
 
-- **Use Case Intake & Backlog (`08`)**: [AIUseCaseCard.md](../Templates/AIUseCaseCard.md) and [AIUseCaseBacklog.csv](../Templates/AIUseCaseBacklog.csv)
+- **Use Case Intake & Backlog (`08`, `08A`)**: [08A Agentic Use Case Ideas & ROI Guide](08A_AgenticUseCaseIdeasAndROIGuide.md) (ideation), [AIUseCaseCard.md](../Templates/AIUseCaseCard.md), and [AIUseCaseBacklog.csv](../Templates/AIUseCaseBacklog.csv)
 - **Pilot-to-Production Gate (`11`)**: [PilotToProductionGate.md](../Templates/PilotToProductionGate.md)
 - **AI Impact Assessment (`12`)**: [AIImpactAssessment.md](../Templates/AIImpactAssessment.md)
 - **Operational Registers & Data Dictionary (`13`)**: [AIDecisionRegister.csv](../Templates/AIDecisionRegister.csv), [ApprovedAIToolRegistry.csv](../Templates/ApprovedAIToolRegistry.csv), and [DataDictionary.md](../Templates/DataDictionary.md)

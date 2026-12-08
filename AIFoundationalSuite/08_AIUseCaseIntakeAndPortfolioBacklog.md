@@ -18,6 +18,8 @@
 
 When employees and Departmental Champions gain access to the **Enterprise AI Platform**, business units rapidly propose dozens of ideas for custom agents and data connectors. Without a standardized intake and scoring mechanism, engineering teams get pulled into high-risk, low-data-readiness science projects ("Overbroad AI Ambition") while high-value, low-risk quick wins sit unbuilt.
 
+> **Companion Pre-Clinic Ideation Guide:** Before drafting intake cards, Business Unit Champions can consult [08A Agentic Use Case Ideas & ROI Guide](08A_AgenticUseCaseIdeasAndROIGuide.md) (`AIAF-DOC-08A`) for a starter menu of single-purpose no-code ideas (`NC-01` to `NC-10`), selective code-first candidates (`HC-01` to `HC-03`), and a quick decision flow for choosing between **Included Seat Pool** no-code builders and **Code-First** custom builds.
+
 This document provides the worked baseline for the canonical AIAF **AI Use Case Card** ([AIUseCaseCard.md](../Templates/AIUseCaseCard.md)) and **Scored Portfolio Backlog** ([AIUseCaseBacklog.csv](../Templates/AIUseCaseBacklog.csv)). It enforces three portfolio management rules:
 
 1. **The SOP Prerequisite**: Before any workflow is approved for a custom agent, the owning business unit must provide a documented Standard Operating Procedure (SOP) defining the step-by-step workflow, decision criteria, exception paths, and human handoffs.

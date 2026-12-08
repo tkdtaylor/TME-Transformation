@@ -358,7 +358,7 @@ Both disciplines coexist: an organization fine-tuning a model and serving it via
 
 The framework progresses through six phases. Different use cases and teams may be at different phases simultaneously. Each gate requires evidence before proceeding.
 
-For teams standing up an AI Center of Excellence, the [AI Foundational Suite](AIFoundationalSuite/README.md) ([00_CoEProductionGuide.md](AIFoundationalSuite/00_CoEProductionGuide.md)) provides 14 pre-populated, vendor-neutral governance and operational baselines (`01` through `14`) sequenced across these phases, complementing the blank per-use-case forms and CSV schemas in [Templates](Templates/README.md).
+For teams standing up an AI Center of Excellence, the [AI Foundational Suite](AIFoundationalSuite/README.md) ([00_CoEProductionGuide.md](AIFoundationalSuite/00_CoEProductionGuide.md)) provides 15 pre-populated, vendor-neutral governance and operational baselines (`01` through `14` plus `08A`) sequenced across these phases, complementing the blank per-use-case forms and CSV schemas in [Templates](Templates/README.md).
 
 ---
 
@@ -394,7 +394,7 @@ For teams standing up an AI Center of Excellence, the [AI Foundational Suite](AI
 - AI Policy Framework v1
 - Approved AI governance structure
 
-Companion baselines in [AIFoundationalSuite](AIFoundationalSuite/README.md): [01 Strategy Charter](AIFoundationalSuite/01_EnterpriseAIStrategyCharter.md), [02 Enterprise AI Policy](AIFoundationalSuite/02_EnterpriseAIPolicyAndDataClassification.md), [03 Data Classification Matrix & Source Register](AIFoundationalSuite/03_DataClassificationMatrixAndSourceRegister.md), [07 Drivers & Thin-vs.-Valued Work](AIFoundationalSuite/07_StrategicDriversAndThinValuedWork.md), [08 Intake & Scored Backlog](AIFoundationalSuite/08_AIUseCaseIntakeAndPortfolioBacklog.md), and [10 Maturity Scorecard & Readiness Roadmap](AIFoundationalSuite/10_AIMaturityScorecardAndReadinessRoadmap.md).
+Companion baselines in [AIFoundationalSuite](AIFoundationalSuite/README.md): [01 Strategy Charter](AIFoundationalSuite/01_EnterpriseAIStrategyCharter.md), [02 Enterprise AI Policy](AIFoundationalSuite/02_EnterpriseAIPolicyAndDataClassification.md), [03 Data Classification Matrix & Source Register](AIFoundationalSuite/03_DataClassificationMatrixAndSourceRegister.md), [07 Drivers & Thin-vs.-Valued Work](AIFoundationalSuite/07_StrategicDriversAndThinValuedWork.md), [08A Agentic Use Case Ideas & ROI Guide](AIFoundationalSuite/08A_AgenticUseCaseIdeasAndROIGuide.md), [08 Intake & Scored Backlog](AIFoundationalSuite/08_AIUseCaseIntakeAndPortfolioBacklog.md), and [10 Maturity Scorecard & Readiness Roadmap](AIFoundationalSuite/10_AIMaturityScorecardAndReadinessRoadmap.md).
 
 ---
 

@@ -4,6 +4,17 @@ All notable changes to this project are recorded here.
 
 The format is inspired by Keep a Changelog, using `YYYY-MM-DD` release dates and semantic versioning starting with `v1.0.0`.
 
+## [1.1.0] - 2026-12-08
+
+### Added
+
+- Added the vendor-neutral companion ideation and ROI sizing guide at [08A_AgenticUseCaseIdeasAndROIGuide.md](AIFoundationalSuite/08A_AgenticUseCaseIdeasAndROIGuide.md) (`AIAF-DOC-08A`), providing a quick decision flow separating **Included Seat Pool** no-code/low-code workflows from selective **Code-First** builds, a starter menu of 10 single-purpose no-code ideas (`NC-01` to `NC-10`), 3 high-ROI code-first candidates (`HC-01` to `HC-03`), and an evergreen 5-component TCO and FinOps sizing model.
+
+### Changed
+
+- Wired [08A_AgenticUseCaseIdeasAndROIGuide.md](AIFoundationalSuite/08A_AgenticUseCaseIdeasAndROIGuide.md) across [README.md](README.md), [AIAdoptionFramework.md](AIAdoptionFramework.md), [Workshops/FacilitatorGuide.md](Workshops/FacilitatorGuide.md), [CONTRIBUTING.md](CONTRIBUTING.md), [AIFoundationalSuite/README.md](AIFoundationalSuite/README.md), [AIFoundationalSuite/00_CoEProductionGuide.md](AIFoundationalSuite/00_CoEProductionGuide.md), [AIFoundationalSuite/08_AIUseCaseIntakeAndPortfolioBacklog.md](AIFoundationalSuite/08_AIUseCaseIntakeAndPortfolioBacklog.md), and [mkdocs.yml](mkdocs.yml), updating the suite count to 16 documents (`00` through `14` plus `08A`) while preserving all existing heading anchors.
+- Bumped release metadata in [CITATION.cff](CITATION.cff) to `1.1.0` (`2026-12-08`).
+
 ## [1.0.1] - 2026-11-21
 
 ### Added

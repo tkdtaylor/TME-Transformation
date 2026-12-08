@@ -4,22 +4,22 @@
 
 | Document Metadata | Details |
 | :---- | :---- |
-| **Document ID** | `AIAF-DOC-00` (Master Overview & CoE Production Guide - 14-Document Suite) |
+| **Document ID** | `AIAF-DOC-00` (Master Overview & CoE Production Guide - 16-Document Suite) |
 | **Document Version** | `v2.0 (Reusable Baseline)` |
 | **Target Audience** | AI Center of Excellence (CoE), Digital Transformation Leadership, Enterprise IT Architecture, Information Security (CISO), Legal, Procurement, Finance, and Business Unit Sponsors |
 | **Primary Internal Owner** | AI Center of Excellence (CoE) Lead & Digital Transformation Lead |
-| **Document Status** | Master Reference Guide & Reusable Template Catalog (Ordered by Operational Priority `01` to `14` Across 4 Tiers) |
+| **Document Status** | Master Reference Guide & Reusable Template Catalog (Ordered by Operational Priority `01` to `14` plus `08A` Across 4 Tiers) |
 
-**Note: Reference Template & Non-Prescriptive Accelerator Notice:** This guide and the 14 companion documents (`01` through `14`) in this folder are provided as **reusable templates and optional starting baselines** to help an organization's AI Center of Excellence (CoE) and internal teams build and scale their own AI governance, security, and operational capabilities. **These templates are non-prescriptive.** Sections have been pre-populated with representative enterprise patterns so your teams do not have to start from a blank page. Every document also includes a self-contained production guide at the top in case it is shared independently without this master guide. Internal teams should freely adapt, consolidate, replace, or discard any section to fit their governance model. Pair these documents with the [AI Adoption Framework (AIAF)](../AIAdoptionFramework.md) and the standalone blank forms in [Templates](../Templates/README.md).
+**Note: Reference Template & Non-Prescriptive Accelerator Notice:** This guide and the 15 companion documents (`01` through `14` plus `08A`) in this folder are provided as **reusable templates and optional starting baselines** to help an organization's AI Center of Excellence (CoE) and internal teams build and scale their own AI governance, security, and operational capabilities. **These templates are non-prescriptive.** Sections have been pre-populated with representative enterprise patterns so your teams do not have to start from a blank page. Every document also includes a self-contained production guide at the top in case it is shared independently without this master guide. Internal teams should freely adapt, consolidate, replace, or discard any section to fit their governance model. Pair these documents with the [AI Adoption Framework (AIAF)](../AIAdoptionFramework.md) and the standalone blank forms in [Templates](../Templates/README.md).
 
 ## 1. Executive Summary: Purpose & Priority Ordering of This 14-Document Suite
 
 Scaling enterprise artificial intelligence across global knowledge workers and power-user champions requires more than provisioning licenses and configuring cloud infrastructure. Organizations that achieve sustained, auditable business value pair their technical rollout with a clear set of **Foundational & Operational AI Governance Documents** owned and maintained by their internal **AI Center of Excellence (CoE)** in partnership with Information Security, Enterprise IT, Legal, Procurement, Finance, and Business Unit leaders.
 
-This folder provides a complete, **14-document reference template suite (`01` through `14`)** anchored on the [AI Adoption Framework (AIAF)](../AIAdoptionFramework.md) and sequenced in **chronological operational priority across four execution tiers**:
+This folder provides a complete, **16-document reference template suite (`00` plus 15 companion documents: `01` through `14` and `08A`)** anchored on the [AI Adoption Framework (AIAF)](../AIAdoptionFramework.md) and sequenced in **chronological operational priority across four execution tiers**:
 
 - **Tier 1 (`01` to `04`) - Day-0 Executive Mandate & Core Data / Workforce Guardrails (Pre-Launch & Initial Go-Live):** Highest blast-radius governance that aligns executive leadership (`01 Strategy Charter`), establishes binding corporate policy and `D1-D5` data tiers (`02 Enterprise AI Policy`), maps `D1-D5` across AI tool surfaces and core data repositories (`03 Data Classification Matrix & Source Register`), and equips every employee with a 1-page Traffic-Light Acceptable Use card (`04 Employee AUP`) on Day 1.
-- **Tier 2 (`05` to `08`) - Wave-1 Value Enablement, Emergency Safety Net & Use-Case Selection (Early Access & Initial Rollout):** Drives immediate Day-1 productivity through Champion-curated departmental workspaces (`05 Knowledge Notebook & Prompt Curation Playbook`), gives InfoSec/SOC a `<15-minute` emergency shutoff for live connectors (`06 Incident Response & Kill-Switch Runbook`), decomposes *Thin Work* vs. *Valued Work* across business capabilities (`07 Strategic Drivers & Thin-vs.-Valued Work`), and ranks candidate workflows (`08 Use Case Intake & Scored Portfolio Backlog`).
+- **Tier 2 (`05` to `08`, `08A`) - Wave-1 Value Enablement, Emergency Safety Net & Use-Case Selection (Early Access & Initial Rollout):** Drives immediate Day-1 productivity through Champion-curated departmental workspaces (`05 Knowledge Notebook & Prompt Curation Playbook`), gives InfoSec/SOC a `<15-minute` emergency shutoff for live connectors (`06 Incident Response & Kill-Switch Runbook`), decomposes *Thin Work* vs. *Valued Work* across business capabilities (`07 Strategic Drivers & Thin-vs.-Valued Work`), accelerates pre-clinic ideation and build-path sizing (`08A Agentic Use Case Ideas & ROI Guide`), and ranks candidate workflows (`08 Use Case Intake & Scored Portfolio Backlog`).
 - **Tier 3 (`09` to `10`) - FinOps Seat Governance & Capability Maturity Roadmap (Post-Launch Adoption & Seat Governance):** Protects license utilization across the seat pool via automated 30/45/60-day seat reclamation and finance-verified ROI telemetry (`09 Value Realization, FinOps & 60-Day Seat SOP`), and tracks programmatic readiness across all 7 AIAF perspectives (`10 AI Maturity Scorecard & 20-Item Readiness Roadmap`).
 - **Tier 4 (`11` to `14`) - Custom Agent Production Gates, Deep Risk, GenAIOps & Vendor Procurement (Custom Agent Rollout & Ongoing Operations):** Governs custom code-first agents and Gateway 2 connectors moving from sandbox to production (`11 Pilot-to-Production [P2P] Gate`), evaluates high-risk or regulated agent workflows against falsifiable RAI metrics and OWASP `LLM01-LLM10` (`12 AI Impact Assessment [AIIA]`), maintains Day-2 operational governance registers and Golden Dataset regression testing (`13 Operational Registers & GenAIOps Guide`), and blocks shadow SaaS AI sprawl (`14 Third-Party SaaS & Vendor AI Procurement Checklist`).
 
@@ -32,7 +32,7 @@ This folder provides a complete, **14-document reference template suite (`01` th
 
 ## 2. Master Directory of the 14 Foundational & Operational Template Documents (Ordered `01` to `14`)
 
-All 14 template documents reside alongside this guide in the [AI Foundational Suite](README.md) folder:
+All 15 companion template documents reside alongside this guide in the [AI Foundational Suite](README.md) folder:
 
 | Doc # | Document Title & Direct Link | When to Establish | Typical Internal Owner | Priority & Impact Rationale |
 | :---: | :--- | :--- | :--- | :--- |
@@ -46,6 +46,7 @@ All 14 template documents reside alongside this guide in the [AI Foundational Su
 | **`06`** | [06 AI Security Incident Response & 90-Day Kill-Switch Drill Runbook](06_AISecurityIncidentAndKillSwitchRunbook.md) (`AIAF-DOC-06`) | **Initial Go-Live** | CISO / SOC Incident Response, AI CoE & IT Operations | **Operational Safety Net for Live Connectors:** Gives InfoSec/SOC and Enterprise IT a `<15-minute` 5-layer emergency shutoff (`SEV-1` to `SEV-4` + quarterly drills `KSD-001` to `KSD-004`) as soon as live enterprise connectors are enabled. |
 | **`07`** | [07 Strategic Drivers, Capability Inventory & Thin-vs.-Valued Work Assessment](07_StrategicDriversAndThinValuedWork.md) (`AIAF-DOC-07`) | **Initial Rollout (CoE Discovery)** | AI CoE Lead & Strategy / Digital Transformation Lead | **Business Work-Redesign Foundation:** Once Day-1 guardrails and notebooks are live, the CoE uses this (`DRV-01..14`, `CAP-01..10`) to identify repetitive *Thin Work* to automate away in favor of high-judgment *Valued Work*. |
 | **`08`** | [08 AI Use Case Intake Cards & Scored Portfolio Backlog](08_AIUseCaseIntakeAndPortfolioBacklog.md) (`AIAF-DOC-08`) | **Initial Rollout (Agent Prioritization)** | AI CoE Intake Lead & Business Unit Champions | **Portfolio Prioritization:** Directly follows `07` to score and rank departmental and code-first custom agent candidates (`UC-001` to `UC-010`) across 6 weighted dimensions so engineering builds the highest-ROI agents first. |
+| **`08A`** | [08A Agentic Use Case Ideas & ROI Guide](08A_AgenticUseCaseIdeasAndROIGuide.md) (`AIAF-DOC-08A`) | **Initial Rollout (Pre-Clinic Ideation)** | AI CoE Intake Lead & Business Unit Sponsors | **Ideation & Build-Path Sizing:** Companion menu to `07` and `08` offering 10 single-purpose no-code ideas (`NC-01` to `NC-10`), 3 code-first candidates (`HC-01` to `HC-03`), a decision flow, and a 5-driver evergreen TCO model. |
 | **TIER 3** | **FINOPS SEAT GOVERNANCE & CAPABILITY MATURITY ROADMAP (`09` to `10`)** | **Post-Launch Adoption & Seat Governance** | **AI CoE, Finance, Identity Admin & Steering Committee** | **Protects license utilization across the seat pool, proves hard ROI, and tracks quarterly capability maturity.** |
 | **`09`** | [09 AI Value Realization, FinOps & 60-Day License Governance SOP](09_ValueRealizationAndSeatGovernanceSOP.md) (`AIAF-DOC-09`) | **Post-Launch Seat Review** | AI CoE Program Lead, Finance & Identity Admin | **Seat Utilization & ROI Proof:** Active by Post-Launch Seat Review to run automated Day 30/45 nudges, reclaim 60-day inactive seats, enforce 11 FinOps levers, and track verified ROI KPIs (`VAL-01` to `VAL-04`) for Finance. |
 | **`10`** | [10 AI Maturity Scorecard, 20-Item Readiness Checklist & Action Roadmap](10_AIMaturityScorecardAndReadinessRoadmap.md) (`AIAF-DOC-10`) | **Recurring Governance Cadence** | AI CoE Steering Committee & Head of Enterprise IT | **Programmatic Maturity Benchmark:** Scores the organization across all 7 AIAF perspectives (`1: Exploring` to `4: Transforming`) and the 20-Item Readiness Checklist (`CHK-01` to `CHK-20`), sequencing the quarterly capability roadmap. |
@@ -61,7 +62,7 @@ The diagram below illustrates the chronological `00 -> 14` priority flow across 
 
 ```
 +-----------------------------------------------------------------------+
-|   ENTERPRISE AI CENTER OF EXCELLENCE (CoE) 14-DOCUMENT PRIORITY FLOW  |
+|  ENTERPRISE AI CENTER OF EXCELLENCE (CoE) 16-DOCUMENT PRIORITY FLOW   |
 +-----------------------------------------------------------------------+
 |                                                                       |
 |  TIER 1: DAY-0 EXECUTIVE MANDATE & CORE DATA / WORKFORCE GUARDRAILS   |
@@ -79,6 +80,7 @@ The diagram below illustrates the chronological `00 -> 14` priority flow across 
 |  | [Doc 06] AI Incident Response & 90-Day Kill-Switch Drill Runbook|  |
 |  | [Doc 07] Strategic Drivers, Capabilities & Thin-vs.-Valued Work |  |
 |  | [Doc 08] AI Use Case Intake Cards & Scored Portfolio Backlog    |  |
+|  | [Doc 08A] Agentic Use Case Ideas & ROI Guide (NC/HC Starter)    |  |
 |  +-----------------------------------------------------------------+  |
 |                                   |                                   |
 |                                   v                                   |
@@ -157,6 +159,13 @@ The diagram below illustrates the chronological `00 -> 14` priority flow across 
 - **Who Produces It:** AI CoE Intake Lead & Business Unit Champions.
 - **What It Covers:** Directly follows Document `07` (`AIAF-DOC-07`) with a 6-dimension weighted **Portfolio Prioritization Matrix** (`Value 25%`, `Data Readiness 20%`, `Risk Inverted 20%`, `Tech Feasibility 15%`, `Strategic Fit 10%`, `Time to Value 10%`), scores 10 representative enterprise candidate use cases (`UC-001` to `UC-010`), and includes full **AI Use Case Intake Cards** for `UC-001` (Document/SOP Synthesis), `UC-004` (Code-First Finance Agent), and `UC-005` (IT & HR Service Desk Agent), paired with [AIUseCaseCard.md](../Templates/AIUseCaseCard.md) and [AIUseCaseBacklog.csv](../Templates/AIUseCaseBacklog.csv).
 
+### 4.8A Document `08A` (`AIAF-DOC-08A`): Agentic Use Case Ideas & ROI Guide
+
+- **Link:** [08A Agentic Use Case Ideas & ROI Guide](08A_AgenticUseCaseIdeasAndROIGuide.md)
+- **Tier & Timing:** **Tier 2** - Initial Rollout (Pre-Clinic Ideation & Build-Path Sizing).
+- **Who Produces It:** AI CoE Intake Lead & Business Unit Sponsors.
+- **What It Covers:** Bridges Document `07` (`AIAF-DOC-07`) and Document `08` (`AIAF-DOC-08`) with a quick decision flow separating **Included Seat Pool** no-code/low-code workflows from selective code-first builds, a curated menu of 10 single-purpose no-code ideas (`NC-01` to `NC-10`), 3 high-ROI code-first candidates (`HC-01` to `HC-03`), and an evergreen 5-component TCO sizing model and FinOps controls ahead of [AIUseCaseCard.md](../Templates/AIUseCaseCard.md) submission.
+
 ### 4.9 Document `09` (`AIAF-DOC-09`): AI Value Realization, FinOps & 60-Day License Governance SOP
 
 - **Link:** [09 AI Value Realization, FinOps & 60-Day License Governance SOP](09_ValueRealizationAndSeatGovernanceSOP.md)
@@ -204,7 +213,7 @@ The diagram below illustrates the chronological `00 -> 14` priority flow across 
 | Execution Tier | Target Timing | Ordered Document Sequence (`01` to `14`) | Core Governance & Business Outcome Achieved |
 | :--- | :--- | :--- | :--- |
 | **Tier 1: Day-0 Executive Mandate & Core Guardrails** | **Pre-Launch & Initial Go-Live** | `01 Strategy Charter` -> `02 Enterprise AI Policy (D1-D5 & NHA)` -> `03 Data Matrix & Source Register` -> `04 Employee 1-Page Traffic-Light AUP` | Aligns leadership on strategic trade-offs, locks `D1-D5` data boundaries across all 12 core repositories, and equips every licensed employee with a 1-page Day-1 safety guide. |
-| **Tier 2: Wave-1 Value Enablement, Safety Net & Intake** | **Early Access & Initial Rollout** | `05 Knowledge Notebook & Prompt Curation Playbook` -> `06 Incident & Kill-Switch Runbook` -> `07 Strategic Drivers & Thin-vs.-Valued Work` -> `08 Use Case Intake & Scored Backlog` | Delivers immediate Day-1 productivity via Champion-curated workspaces (`CAT-001..008`), gives InfoSec/SOC a `<15-min` emergency shutoff, and ranks custom agent candidates objectively. |
+| **Tier 2: Wave-1 Value Enablement, Safety Net & Intake** | **Early Access & Initial Rollout** | `05 Knowledge Notebook & Prompt Curation Playbook` -> `06 Incident & Kill-Switch Runbook` -> `07 Strategic Drivers & Thin-vs.-Valued Work` -> `08A Agentic Use Case Ideas & ROI Guide` -> `08 Use Case Intake & Scored Backlog` | Delivers immediate Day-1 productivity via Champion-curated workspaces (`CAT-001..008`), gives InfoSec/SOC a `<15-min` emergency shutoff, guides BU ideation, and ranks custom agent candidates objectively. |
 | **Tier 3: FinOps Seat Governance & Maturity Roadmap** | **Post-Launch Adoption & Seat Governance** | `09 Value Realization, FinOps & 60-Day Seat SOP` -> `10 AI Maturity Scorecard & 20-Item Readiness Roadmap` | Automates Day 30/45/60 inactive license reclamation, proves finance-verified ROI (`VAL-01..04`), and tracks quarterly capability maturity across all 7 AIAF perspectives for the Steering Committee. |
 | **Tier 4: Custom Agent P2P Gates, Deep Risk & GenAIOps** | **Custom Agent Rollout & Ongoing Operations** | `11 Pilot-to-Production (P2P) Gate` -> `12 AI Impact Assessment (AIIA) & OWASP` -> `13 Operational Registers & GenAIOps` -> `14 Third-Party Vendor AI Checklist` | Promotes custom code-first agents safely to production (`>= 85%` Golden Eval pass rate), enforces OWASP `LLM01-LLM10` controls, prevents model/prompt drift, and blocks duplicate shadow SaaS AI spend. |
 
